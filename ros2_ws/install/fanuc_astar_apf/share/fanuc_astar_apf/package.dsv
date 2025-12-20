@@ -1,0 +1,9 @@
+source;share/fanuc_astar_apf/hook/pythonpath.ps1
+source;share/fanuc_astar_apf/hook/pythonpath.dsv
+source;share/fanuc_astar_apf/hook/pythonpath.sh
+source;share/fanuc_astar_apf/hook/ament_prefix_path.ps1
+source;share/fanuc_astar_apf/hook/ament_prefix_path.dsv
+source;share/fanuc_astar_apf/hook/ament_prefix_path.sh
+source;../../build/fanuc_astar_apf/share/fanuc_astar_apf/hook/pythonpath_develop.ps1
+source;../../build/fanuc_astar_apf/share/fanuc_astar_apf/hook/pythonpath_develop.dsv
+source;../../build/fanuc_astar_apf/share/fanuc_astar_apf/hook/pythonpath_develop.sh

@@ -1,0 +1,3 @@
+Invoking command in '/home/ubuntu/ros2_ws/build/xarm_description': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/ubuntu/ros2_ws/build/xarm_description -- -j14 -l14
+Invoked command in '/home/ubuntu/ros2_ws/build/xarm_description' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/ubuntu/ros2_ws/build/xarm_description -- -j14 -l14
+Invoking command in '/home/ubuntu/ros2_ws/build/xarm_description': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/ubuntu/ros2_ws/build/xarm_description

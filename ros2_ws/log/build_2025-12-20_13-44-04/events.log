@@ -1,0 +1,276 @@
+[0.000000] (-) TimerEvent: {}
+[0.000292] (fanuc_astar_apf) JobQueued: {'identifier': 'fanuc_astar_apf', 'dependencies': OrderedDict()}
+[0.000501] (mbot_demo) JobQueued: {'identifier': 'mbot_demo', 'dependencies': OrderedDict()}
+[0.001036] (realsense_gazebo_plugin) JobQueued: {'identifier': 'realsense_gazebo_plugin', 'dependencies': OrderedDict()}
+[0.001196] (uf_ros_lib) JobQueued: {'identifier': 'uf_ros_lib', 'dependencies': OrderedDict()}
+[0.001332] (xarm_description) JobQueued: {'identifier': 'xarm_description', 'dependencies': OrderedDict()}
+[0.001373] (xarm_msgs) JobQueued: {'identifier': 'xarm_msgs', 'dependencies': OrderedDict()}
+[0.001457] (xarm_sdk) JobQueued: {'identifier': 'xarm_sdk', 'dependencies': OrderedDict()}
+[0.002188] (xarm_api) JobQueued: {'identifier': 'xarm_api', 'dependencies': OrderedDict([('xarm_description', '/home/ubuntu/ros2_ws/install/xarm_description'), ('xarm_msgs', '/home/ubuntu/ros2_ws/install/xarm_msgs'), ('xarm_sdk', '/home/ubuntu/ros2_ws/install/xarm_sdk')])}
+[0.002407] (d435i_xarm_setup) JobQueued: {'identifier': 'd435i_xarm_setup', 'dependencies': OrderedDict([('xarm_description', '/home/ubuntu/ros2_ws/install/xarm_description'), ('xarm_msgs', '/home/ubuntu/ros2_ws/install/xarm_msgs'), ('xarm_sdk', '/home/ubuntu/ros2_ws/install/xarm_sdk'), ('xarm_api', '/home/ubuntu/ros2_ws/install/xarm_api')])}
+[0.002466] (xarm_controller) JobQueued: {'identifier': 'xarm_controller', 'dependencies': OrderedDict([('xarm_description', '/home/ubuntu/ros2_ws/install/xarm_description'), ('xarm_msgs', '/home/ubuntu/ros2_ws/install/xarm_msgs'), ('xarm_sdk', '/home/ubuntu/ros2_ws/install/xarm_sdk'), ('xarm_api', '/home/ubuntu/ros2_ws/install/xarm_api')])}
+[0.002524] (xarm_gazebo) JobQueued: {'identifier': 'xarm_gazebo', 'dependencies': OrderedDict([('uf_ros_lib', '/home/ubuntu/ros2_ws/install/uf_ros_lib'), ('xarm_description', '/home/ubuntu/ros2_ws/install/xarm_description'), ('xarm_msgs', '/home/ubuntu/ros2_ws/install/xarm_msgs'), ('xarm_sdk', '/home/ubuntu/ros2_ws/install/xarm_sdk'), ('xarm_api', '/home/ubuntu/ros2_ws/install/xarm_api'), ('xarm_controller', '/home/ubuntu/ros2_ws/install/xarm_controller')])}
+[0.002584] (xarm_moveit_config) JobQueued: {'identifier': 'xarm_moveit_config', 'dependencies': OrderedDict([('uf_ros_lib', '/home/ubuntu/ros2_ws/install/uf_ros_lib'), ('xarm_description', '/home/ubuntu/ros2_ws/install/xarm_description'), ('xarm_msgs', '/home/ubuntu/ros2_ws/install/xarm_msgs'), ('xarm_sdk', '/home/ubuntu/ros2_ws/install/xarm_sdk'), ('xarm_api', '/home/ubuntu/ros2_ws/install/xarm_api'), ('xarm_controller', '/home/ubuntu/ros2_ws/install/xarm_controller'), ('xarm_gazebo', '/home/ubuntu/ros2_ws/install/xarm_gazebo')])}
+[0.002644] (xarm_moveit_servo) JobQueued: {'identifier': 'xarm_moveit_servo', 'dependencies': OrderedDict([('uf_ros_lib', '/home/ubuntu/ros2_ws/install/uf_ros_lib'), ('xarm_description', '/home/ubuntu/ros2_ws/install/xarm_description'), ('xarm_msgs', '/home/ubuntu/ros2_ws/install/xarm_msgs'), ('xarm_sdk', '/home/ubuntu/ros2_ws/install/xarm_sdk'), ('xarm_api', '/home/ubuntu/ros2_ws/install/xarm_api'), ('xarm_controller', '/home/ubuntu/ros2_ws/install/xarm_controller'), ('xarm_gazebo', '/home/ubuntu/ros2_ws/install/xarm_gazebo'), ('xarm_moveit_config', '/home/ubuntu/ros2_ws/install/xarm_moveit_config')])}
+[0.002705] (xarm_planner) JobQueued: {'identifier': 'xarm_planner', 'dependencies': OrderedDict([('uf_ros_lib', '/home/ubuntu/ros2_ws/install/uf_ros_lib'), ('xarm_description', '/home/ubuntu/ros2_ws/install/xarm_description'), ('xarm_msgs', '/home/ubuntu/ros2_ws/install/xarm_msgs'), ('xarm_sdk', '/home/ubuntu/ros2_ws/install/xarm_sdk'), ('xarm_api', '/home/ubuntu/ros2_ws/install/xarm_api'), ('xarm_controller', '/home/ubuntu/ros2_ws/install/xarm_controller'), ('xarm_gazebo', '/home/ubuntu/ros2_ws/install/xarm_gazebo'), ('xarm_moveit_config', '/home/ubuntu/ros2_ws/install/xarm_moveit_config')])}
+[0.002761] (xarm_description) JobStarted: {'identifier': 'xarm_description'}
+[0.004487] (xarm_msgs) JobStarted: {'identifier': 'xarm_msgs'}
+[0.006952] (xarm_sdk) JobStarted: {'identifier': 'xarm_sdk'}
+[0.009425] (uf_ros_lib) JobStarted: {'identifier': 'uf_ros_lib'}
+[0.014812] (fanuc_astar_apf) JobStarted: {'identifier': 'fanuc_astar_apf'}
+[0.021328] (mbot_demo) JobStarted: {'identifier': 'mbot_demo'}
+[0.025099] (realsense_gazebo_plugin) JobStarted: {'identifier': 'realsense_gazebo_plugin'}
+[0.028857] (xarm_description) JobProgress: {'identifier': 'xarm_description', 'progress': 'cmake'}
+[0.031536] (xarm_description) Command: {'cmd': ['/usr/bin/cmake', '/home/ubuntu/ros2_ws/src/xarm_ros2/xarm_description', '-DAMENT_CMAKE_SYMLINK_INSTALL=1', '-DCMAKE_INSTALL_PREFIX=/home/ubuntu/ros2_ws/install/xarm_description'], 'cwd': '/home/ubuntu/ros2_ws/build/xarm_description', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'ubuntu'), ('HOSTNAME', '065476be7c77'), ('SHLVL', '1'), ('LIBGL_ALWAYS_SOFTWARE', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/root'), ('OLDPWD', '/home/ubuntu/ros2_ws/src'), ('ROS_PYTHON_VERSION', '3'), ('LC_CTYPE', 'C.UTF-8'), ('ROS_DISTRO', 'humble'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('TERM', 'xterm'), ('ROS_LOCALHOST_ONLY', '0'), ('QT_X11_NO_MITSHM', '1'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin'), ('RMW_IMPLEMENTATION', 'rmw_cyclonedds_cpp'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('ROS_DOMAIN_ID', '42'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('PASSWD', 'ubuntu'), ('PWD', '/home/ubuntu/ros2_ws/build/xarm_description'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[0.034153] (xarm_msgs) JobProgress: {'identifier': 'xarm_msgs', 'progress': 'cmake'}
+[0.035490] (xarm_msgs) Command: {'cmd': ['/usr/bin/cmake', '/home/ubuntu/ros2_ws/src/xarm_ros2/xarm_msgs', '-DAMENT_CMAKE_SYMLINK_INSTALL=1', '-DCMAKE_INSTALL_PREFIX=/home/ubuntu/ros2_ws/install/xarm_msgs'], 'cwd': '/home/ubuntu/ros2_ws/build/xarm_msgs', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'ubuntu'), ('HOSTNAME', '065476be7c77'), ('SHLVL', '1'), ('LIBGL_ALWAYS_SOFTWARE', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/root'), ('OLDPWD', '/home/ubuntu/ros2_ws/src'), ('ROS_PYTHON_VERSION', '3'), ('LC_CTYPE', 'C.UTF-8'), ('ROS_DISTRO', 'humble'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('TERM', 'xterm'), ('ROS_LOCALHOST_ONLY', '0'), ('QT_X11_NO_MITSHM', '1'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin'), ('RMW_IMPLEMENTATION', 'rmw_cyclonedds_cpp'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('ROS_DOMAIN_ID', '42'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('PASSWD', 'ubuntu'), ('PWD', '/home/ubuntu/ros2_ws/build/xarm_msgs'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[0.037691] (xarm_sdk) JobProgress: {'identifier': 'xarm_sdk', 'progress': 'cmake'}
+[0.039557] (xarm_sdk) Command: {'cmd': ['/usr/bin/cmake', '/home/ubuntu/ros2_ws/src/xarm_ros2/xarm_sdk', '-DAMENT_CMAKE_SYMLINK_INSTALL=1', '-DCMAKE_INSTALL_PREFIX=/home/ubuntu/ros2_ws/install/xarm_sdk'], 'cwd': '/home/ubuntu/ros2_ws/build/xarm_sdk', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'ubuntu'), ('HOSTNAME', '065476be7c77'), ('SHLVL', '1'), ('LIBGL_ALWAYS_SOFTWARE', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/root'), ('OLDPWD', '/home/ubuntu/ros2_ws/src'), ('ROS_PYTHON_VERSION', '3'), ('LC_CTYPE', 'C.UTF-8'), ('ROS_DISTRO', 'humble'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('TERM', 'xterm'), ('ROS_LOCALHOST_ONLY', '0'), ('QT_X11_NO_MITSHM', '1'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin'), ('RMW_IMPLEMENTATION', 'rmw_cyclonedds_cpp'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('ROS_DOMAIN_ID', '42'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('PASSWD', 'ubuntu'), ('PWD', '/home/ubuntu/ros2_ws/build/xarm_sdk'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[0.100000] (-) TimerEvent: {}
+[0.201107] (-) TimerEvent: {}
+[0.309023] (-) TimerEvent: {}
+[0.309918] (mbot_demo) JobProgress: {'identifier': 'mbot_demo', 'progress': 'cmake'}
+[0.313721] (mbot_demo) Command: {'cmd': ['/usr/bin/cmake', '/home/ubuntu/ros2_ws/src/xarm_ros2/demo/mbot_demo', '-DAMENT_CMAKE_SYMLINK_INSTALL=1', '-DCMAKE_INSTALL_PREFIX=/home/ubuntu/ros2_ws/install/mbot_demo'], 'cwd': '/home/ubuntu/ros2_ws/build/mbot_demo', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'ubuntu'), ('HOSTNAME', '065476be7c77'), ('SHLVL', '1'), ('LIBGL_ALWAYS_SOFTWARE', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/root'), ('OLDPWD', '/home/ubuntu/ros2_ws/src'), ('ROS_PYTHON_VERSION', '3'), ('LC_CTYPE', 'C.UTF-8'), ('ROS_DISTRO', 'humble'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('TERM', 'xterm'), ('ROS_LOCALHOST_ONLY', '0'), ('QT_X11_NO_MITSHM', '1'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin'), ('RMW_IMPLEMENTATION', 'rmw_cyclonedds_cpp'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('ROS_DOMAIN_ID', '42'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('PASSWD', 'ubuntu'), ('PWD', '/home/ubuntu/ros2_ws/build/mbot_demo'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[0.318855] (xarm_description) StdoutLine: {'line': b'-- The C compiler identification is GNU 11.4.0\n'}
+[0.320656] (xarm_description) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 11.4.0\n'}
+[0.323497] (xarm_description) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[0.324144] (xarm_msgs) StdoutLine: {'line': b'-- The C compiler identification is GNU 11.4.0\n'}
+[0.328878] (xarm_msgs) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 11.4.0\n'}
+[0.330854] (xarm_msgs) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[0.332010] (xarm_sdk) StdoutLine: {'line': b'-- The C compiler identification is GNU 11.4.0\n'}
+[0.332686] (xarm_sdk) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 11.4.0\n'}
+[0.337825] (xarm_sdk) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[0.338825] (realsense_gazebo_plugin) JobProgress: {'identifier': 'realsense_gazebo_plugin', 'progress': 'cmake'}
+[0.339159] (realsense_gazebo_plugin) Command: {'cmd': ['/usr/bin/cmake', '/home/ubuntu/ros2_ws/src/xarm_ros2/thirdparty/realsense_gazebo_plugin', '-DAMENT_CMAKE_SYMLINK_INSTALL=1', '-DCMAKE_INSTALL_PREFIX=/home/ubuntu/ros2_ws/install/realsense_gazebo_plugin'], 'cwd': '/home/ubuntu/ros2_ws/build/realsense_gazebo_plugin', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'ubuntu'), ('HOSTNAME', '065476be7c77'), ('SHLVL', '1'), ('LIBGL_ALWAYS_SOFTWARE', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/root'), ('OLDPWD', '/home/ubuntu/ros2_ws/src'), ('ROS_PYTHON_VERSION', '3'), ('LC_CTYPE', 'C.UTF-8'), ('ROS_DISTRO', 'humble'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('TERM', 'xterm'), ('ROS_LOCALHOST_ONLY', '0'), ('QT_X11_NO_MITSHM', '1'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin'), ('RMW_IMPLEMENTATION', 'rmw_cyclonedds_cpp'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('ROS_DOMAIN_ID', '42'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('PASSWD', 'ubuntu'), ('PWD', '/home/ubuntu/ros2_ws/build/realsense_gazebo_plugin'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[0.350357] (xarm_description) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[0.351882] (xarm_sdk) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[0.353915] (xarm_msgs) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[0.354651] (xarm_description) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[0.355684] (xarm_description) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[0.356405] (xarm_description) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[0.357327] (xarm_sdk) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[0.358203] (xarm_sdk) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[0.359120] (xarm_sdk) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[0.360063] (xarm_msgs) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[0.363131] (xarm_msgs) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[0.364199] (xarm_msgs) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[0.365238] (xarm_description) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[0.366011] (xarm_msgs) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[0.366692] (xarm_sdk) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[0.389024] (realsense_gazebo_plugin) StdoutLine: {'line': b'-- The C compiler identification is GNU 11.4.0\n'}
+[0.396557] (mbot_demo) StdoutLine: {'line': b'-- The C compiler identification is GNU 11.4.0\n'}
+[0.411193] (-) TimerEvent: {}
+[0.446946] (realsense_gazebo_plugin) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 11.4.0\n'}
+[0.453997] (realsense_gazebo_plugin) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[0.456254] (mbot_demo) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 11.4.0\n'}
+[0.469987] (xarm_sdk) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[0.473723] (mbot_demo) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[0.474533] (xarm_msgs) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[0.476947] (xarm_sdk) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[0.478298] (xarm_sdk) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[0.478971] (xarm_sdk) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[0.481718] (xarm_msgs) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[0.483010] (xarm_msgs) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[0.484392] (xarm_msgs) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[0.486791] (xarm_sdk) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[0.492530] (xarm_msgs) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[0.494241] (xarm_description) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[0.503363] (xarm_description) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[0.504875] (xarm_description) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[0.505749] (xarm_description) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[0.512124] (xarm_description) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[0.514766] (-) TimerEvent: {}
+[0.588158] (realsense_gazebo_plugin) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[0.589567] (xarm_msgs) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter \n'}
+[0.590529] (xarm_sdk) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter \n'}
+[0.594780] (realsense_gazebo_plugin) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[0.597480] (realsense_gazebo_plugin) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[0.598480] (realsense_gazebo_plugin) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[0.604656] (realsense_gazebo_plugin) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[0.610298] (xarm_description) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter \n'}
+[0.612135] (mbot_demo) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[0.615947] (-) TimerEvent: {}
+[0.620013] (mbot_demo) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[0.620807] (mbot_demo) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[0.621203] (mbot_demo) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[0.625905] (mbot_demo) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[0.645800] (fanuc_astar_apf) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'develop', '--editable', '--build-directory', '/home/ubuntu/ros2_ws/build/fanuc_astar_apf/build', '--no-deps', 'symlink_data'], 'cwd': '/home/ubuntu/ros2_ws/build/fanuc_astar_apf', 'env': {'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'ubuntu', 'HOSTNAME': '065476be7c77', 'SHLVL': '1', 'LIBGL_ALWAYS_SOFTWARE': '1', 'LD_LIBRARY_PATH': '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib', 'HOME': '/root', 'OLDPWD': '/home/ubuntu/ros2_ws/src', 'ROS_PYTHON_VERSION': '3', 'LC_CTYPE': 'C.UTF-8', 'ROS_DISTRO': 'humble', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'TERM': 'xterm', 'ROS_LOCALHOST_ONLY': '0', 'QT_X11_NO_MITSHM': '1', 'PATH': '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin', 'RMW_IMPLEMENTATION': 'rmw_cyclonedds_cpp', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:', 'ROS_DOMAIN_ID': '42', 'AMENT_PREFIX_PATH': '/opt/ros/humble', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'PASSWD': 'ubuntu', 'PWD': '/home/ubuntu/ros2_ws/build/fanuc_astar_apf', 'PYTHONPATH': '/home/ubuntu/ros2_ws/build/fanuc_astar_apf/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ubuntu/ros2_ws/install/fanuc_astar_apf/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages', 'COLCON': '1'}, 'shell': False}
+[0.657488] (xarm_sdk) StdoutLine: {'line': b'-- Override CMake install command with custom implementation using symlinks instead of copying resources\n'}
+[0.660986] (xarm_msgs) StdoutLine: {'line': b'-- Override CMake install command with custom implementation using symlinks instead of copying resources\n'}
+[0.661964] (uf_ros_lib) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'develop', '--editable', '--build-directory', '/home/ubuntu/ros2_ws/build/uf_ros_lib/build', '--no-deps', 'symlink_data'], 'cwd': '/home/ubuntu/ros2_ws/build/uf_ros_lib', 'env': {'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'ubuntu', 'HOSTNAME': '065476be7c77', 'SHLVL': '1', 'LIBGL_ALWAYS_SOFTWARE': '1', 'LD_LIBRARY_PATH': '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib', 'HOME': '/root', 'OLDPWD': '/home/ubuntu/ros2_ws/src', 'ROS_PYTHON_VERSION': '3', 'LC_CTYPE': 'C.UTF-8', 'ROS_DISTRO': 'humble', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'TERM': 'xterm', 'ROS_LOCALHOST_ONLY': '0', 'QT_X11_NO_MITSHM': '1', 'PATH': '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin', 'RMW_IMPLEMENTATION': 'rmw_cyclonedds_cpp', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:', 'ROS_DOMAIN_ID': '42', 'AMENT_PREFIX_PATH': '/opt/ros/humble', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'PASSWD': 'ubuntu', 'PWD': '/home/ubuntu/ros2_ws/build/uf_ros_lib', 'PYTHONPATH': '/home/ubuntu/ros2_ws/build/uf_ros_lib/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ubuntu/ros2_ws/install/uf_ros_lib/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages', 'COLCON': '1'}, 'shell': False}
+[0.668713] (xarm_description) StdoutLine: {'line': b'-- Override CMake install command with custom implementation using symlinks instead of copying resources\n'}
+[0.700172] (xarm_msgs) StdoutLine: {'line': b'-- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)\n'}
+[0.700570] (xarm_description) StdoutLine: {'line': b'-- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)\n'}
+[0.700985] (xarm_sdk) StdoutLine: {'line': b'-- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)\n'}
+[0.717091] (-) TimerEvent: {}
+[0.719704] (realsense_gazebo_plugin) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[0.728310] (realsense_gazebo_plugin) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[0.729398] (realsense_gazebo_plugin) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[0.730922] (realsense_gazebo_plugin) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[0.745213] (realsense_gazebo_plugin) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[0.746510] (mbot_demo) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[0.754574] (mbot_demo) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[0.755178] (mbot_demo) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[0.757939] (mbot_demo) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[0.763918] (mbot_demo) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[0.768334] (xarm_sdk) StderrLine: {'line': b'\x1b[31mCMake Error at CMakeLists.txt:57 (message):\n'}
+[0.769531] (xarm_sdk) StderrLine: {'line': b'  xarm_sdk contains sub-modules, Please use the following command to get or\n'}
+[0.770576] (xarm_sdk) StderrLine: {'line': b'  update the sub-module code first\n'}
+[0.771460] (xarm_sdk) StderrLine: {'line': b'\n'}
+[0.772360] (xarm_sdk) StderrLine: {'line': b'    $ git pull\n'}
+[0.773172] (xarm_sdk) StderrLine: {'line': b'    $ git submodule sync\n'}
+[0.774866] (xarm_sdk) StderrLine: {'line': b'    $ git submodule update --init --remote\n'}
+[0.775179] (xarm_sdk) StderrLine: {'line': b'\n'}
+[0.775437] (xarm_sdk) StderrLine: {'line': b'\x1b[0m\n'}
+[0.775617] (xarm_sdk) StdoutLine: {'line': b'-- Configuring incomplete, errors occurred!\n'}
+[0.777065] (xarm_sdk) StdoutLine: {'line': b'See also "/home/ubuntu/ros2_ws/build/xarm_sdk/CMakeFiles/CMakeOutput.log".\n'}
+[0.778587] (xarm_msgs) StdoutLine: {'line': b'-- Found std_msgs: 4.9.0 (/opt/ros/humble/share/std_msgs/cmake)\n'}
+[0.780061] (xarm_sdk) CommandEnded: {'returncode': 1}
+[0.793363] (fanuc_astar_apf) StdoutLine: {'line': b'running develop\n'}
+[0.805976] (xarm_msgs) StdoutLine: {'line': b'-- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)\n'}
+[0.809959] (xarm_msgs) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[0.811574] (xarm_description) StdoutLine: {'line': b"-- Added test 'copyright' to check source files copyright and LICENSE\n"}
+[0.814139] (uf_ros_lib) StdoutLine: {'line': b'running develop\n'}
+[0.818061] (-) TimerEvent: {}
+[0.819073] (xarm_msgs) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)\n'}
+[0.821876] (xarm_sdk) JobEnded: {'identifier': 'xarm_sdk', 'rc': 1}
+[0.824773] (realsense_gazebo_plugin) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter \n'}
+[0.834941] (xarm_msgs) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[0.844865] (mbot_demo) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter \n'}
+[0.848127] (xarm_msgs) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[0.867164] (realsense_gazebo_plugin) StdoutLine: {'line': b'-- Override CMake install command with custom implementation using symlinks instead of copying resources\n'}
+[0.872432] (fanuc_astar_apf) StdoutLine: {'line': b'running egg_info\n'}
+[0.873510] (fanuc_astar_apf) StdoutLine: {'line': b'creating fanuc_astar_apf.egg-info\n'}
+[0.874075] (fanuc_astar_apf) StdoutLine: {'line': b'writing fanuc_astar_apf.egg-info/PKG-INFO\n'}
+[0.875069] (fanuc_astar_apf) StdoutLine: {'line': b'writing dependency_links to fanuc_astar_apf.egg-info/dependency_links.txt\n'}
+[0.875969] (xarm_msgs) StdoutLine: {'line': b'-- Found geometry_msgs: 4.9.0 (/opt/ros/humble/share/geometry_msgs/cmake)\n'}
+[0.876488] (fanuc_astar_apf) StdoutLine: {'line': b'writing entry points to fanuc_astar_apf.egg-info/entry_points.txt\n'}
+[0.877146] (fanuc_astar_apf) StdoutLine: {'line': b'writing requirements to fanuc_astar_apf.egg-info/requires.txt\n'}
+[0.877656] (fanuc_astar_apf) StdoutLine: {'line': b'writing top-level names to fanuc_astar_apf.egg-info/top_level.txt\n'}
+[0.881974] (fanuc_astar_apf) StdoutLine: {'line': b"writing manifest file 'fanuc_astar_apf.egg-info/SOURCES.txt'\n"}
+[0.889000] (xarm_msgs) StdoutLine: {'line': b'-- Found rosidl_default_generators: 1.2.0 (/opt/ros/humble/share/rosidl_default_generators/cmake)\n'}
+[0.889533] (fanuc_astar_apf) StdoutLine: {'line': b"reading manifest file 'fanuc_astar_apf.egg-info/SOURCES.txt'\n"}
+[0.889987] (mbot_demo) StdoutLine: {'line': b'-- Override CMake install command with custom implementation using symlinks instead of copying resources\n'}
+[0.892332] (fanuc_astar_apf) StdoutLine: {'line': b"writing manifest file 'fanuc_astar_apf.egg-info/SOURCES.txt'\n"}
+[0.892851] (uf_ros_lib) StdoutLine: {'line': b'running egg_info\n'}
+[0.893793] (uf_ros_lib) StdoutLine: {'line': b'creating uf_ros_lib.egg-info\n'}
+[0.894492] (uf_ros_lib) StdoutLine: {'line': b'writing uf_ros_lib.egg-info/PKG-INFO\n'}
+[0.895370] (uf_ros_lib) StdoutLine: {'line': b'writing dependency_links to uf_ros_lib.egg-info/dependency_links.txt\n'}
+[0.896082] (fanuc_astar_apf) StdoutLine: {'line': b'running build_ext\n'}
+[0.898094] (fanuc_astar_apf) StdoutLine: {'line': b'Creating /home/ubuntu/ros2_ws/install/fanuc_astar_apf/lib/python3.10/site-packages/fanuc-astar-apf.egg-link (link to .)\n'}
+[0.900154] (uf_ros_lib) StdoutLine: {'line': b'writing entry points to uf_ros_lib.egg-info/entry_points.txt\n'}
+[0.901674] (uf_ros_lib) StdoutLine: {'line': b'writing requirements to uf_ros_lib.egg-info/requires.txt\n'}
+[0.902330] (uf_ros_lib) StdoutLine: {'line': b'writing top-level names to uf_ros_lib.egg-info/top_level.txt\n'}
+[0.903334] (uf_ros_lib) StdoutLine: {'line': b"writing manifest file 'uf_ros_lib.egg-info/SOURCES.txt'\n"}
+[0.904600] (fanuc_astar_apf) StdoutLine: {'line': b'\n'}
+[0.905744] (fanuc_astar_apf) StdoutLine: {'line': b'Installed /home/ubuntu/ros2_ws/build/fanuc_astar_apf\n'}
+[0.906373] (fanuc_astar_apf) StdoutLine: {'line': b'running symlink_data\n'}
+[0.906911] (fanuc_astar_apf) StdoutLine: {'line': b'creating /home/ubuntu/ros2_ws/install/fanuc_astar_apf/share/ament_index\n'}
+[0.907418] (fanuc_astar_apf) StdoutLine: {'line': b'creating /home/ubuntu/ros2_ws/install/fanuc_astar_apf/share/ament_index/resource_index\n'}
+[0.907757] (fanuc_astar_apf) StdoutLine: {'line': b'creating /home/ubuntu/ros2_ws/install/fanuc_astar_apf/share/ament_index/resource_index/packages\n'}
+[0.908330] (fanuc_astar_apf) StdoutLine: {'line': b'symbolically linking /home/ubuntu/ros2_ws/build/fanuc_astar_apf/resource/fanuc_astar_apf -> /home/ubuntu/ros2_ws/install/fanuc_astar_apf/share/ament_index/resource_index/packages\n'}
+[0.908815] (fanuc_astar_apf) StdoutLine: {'line': b'symbolically linking /home/ubuntu/ros2_ws/build/fanuc_astar_apf/package.xml -> /home/ubuntu/ros2_ws/install/fanuc_astar_apf/share/fanuc_astar_apf\n'}
+[0.910244] (uf_ros_lib) StdoutLine: {'line': b"reading manifest file 'uf_ros_lib.egg-info/SOURCES.txt'\n"}
+[0.911412] (realsense_gazebo_plugin) StdoutLine: {'line': b'-- Found rclcpp: 16.0.16 (/opt/ros/humble/share/rclcpp/cmake)\n'}
+[0.912023] (uf_ros_lib) StdoutLine: {'line': b"writing manifest file 'uf_ros_lib.egg-info/SOURCES.txt'\n"}
+[0.912421] (uf_ros_lib) StdoutLine: {'line': b'running build_ext\n'}
+[0.913539] (uf_ros_lib) StdoutLine: {'line': b'Creating /home/ubuntu/ros2_ws/install/uf_ros_lib/lib/python3.10/site-packages/uf-ros-lib.egg-link (link to .)\n'}
+[0.914328] (uf_ros_lib) StdoutLine: {'line': b'\n'}
+[0.916715] (uf_ros_lib) StdoutLine: {'line': b'Installed /home/ubuntu/ros2_ws/build/uf_ros_lib\n'}
+[0.917380] (uf_ros_lib) StdoutLine: {'line': b'running symlink_data\n'}
+[0.919442] (-) TimerEvent: {}
+[0.919967] (uf_ros_lib) StdoutLine: {'line': b'creating /home/ubuntu/ros2_ws/install/uf_ros_lib/share/ament_index\n'}
+[0.921098] (uf_ros_lib) StdoutLine: {'line': b'creating /home/ubuntu/ros2_ws/install/uf_ros_lib/share/ament_index/resource_index\n'}
+[0.921941] (uf_ros_lib) StdoutLine: {'line': b'creating /home/ubuntu/ros2_ws/install/uf_ros_lib/share/ament_index/resource_index/packages\n'}
+[0.922471] (uf_ros_lib) StdoutLine: {'line': b'symbolically linking /home/ubuntu/ros2_ws/build/uf_ros_lib/resource/uf_ros_lib -> /home/ubuntu/ros2_ws/install/uf_ros_lib/share/ament_index/resource_index/packages\n'}
+[0.925501] (uf_ros_lib) StdoutLine: {'line': b'symbolically linking /home/ubuntu/ros2_ws/build/uf_ros_lib/package.xml -> /home/ubuntu/ros2_ws/install/uf_ros_lib/share/uf_ros_lib\n'}
+[0.926306] (fanuc_astar_apf) JobEnded: {'identifier': 'fanuc_astar_apf', 'rc': 'SIGINT'}
+[0.928920] (mbot_demo) StdoutLine: {'line': b'-- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)\n'}
+[0.935325] (uf_ros_lib) JobEnded: {'identifier': 'uf_ros_lib', 'rc': 'SIGINT'}
+[0.937143] (realsense_gazebo_plugin) StdoutLine: {'line': b'-- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)\n'}
+[0.938409] (realsense_gazebo_plugin) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[0.942558] (realsense_gazebo_plugin) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)\n'}
+[0.949419] (realsense_gazebo_plugin) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[0.960328] (realsense_gazebo_plugin) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[0.997503] (realsense_gazebo_plugin) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)\n'}
+[0.999611] (realsense_gazebo_plugin) StdoutLine: {'line': b'-- Found rmw_cyclonedds_cpp: 1.3.4 (/opt/ros/humble/share/rmw_cyclonedds_cpp/cmake)\n'}
+[1.006060] (mbot_demo) StdoutLine: {'line': b"-- Added test 'copyright' to check source files copyright and LICENSE\n"}
+[1.017354] (realsense_gazebo_plugin) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_cyclonedds_cpp' as default\n"}
+[1.019952] (-) TimerEvent: {}
+[1.030148] (realsense_gazebo_plugin) StdoutLine: {'line': b'-- Looking for pthread.h\n'}
+[1.060460] (mbot_demo) StdoutLine: {'line': b"-- Added test 'flake8' to check Python code syntax and style conventions\n"}
+[1.066464] (mbot_demo) StdoutLine: {'line': b"-- Added test 'lint_cmake' to check CMake code style\n"}
+[1.069671] (mbot_demo) StdoutLine: {'line': b"-- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257\n"}
+[1.094601] (mbot_demo) StdoutLine: {'line': b"-- Added test 'xmllint' to check XML markup files\n"}
+[1.106570] (mbot_demo) StdoutLine: {'line': b'-- Configuring done\n'}
+[1.121008] (-) TimerEvent: {}
+[1.124756] (realsense_gazebo_plugin) StdoutLine: {'line': b'-- Looking for pthread.h - found\n'}
+[1.126702] (realsense_gazebo_plugin) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD\n'}
+[1.142535] (mbot_demo) StdoutLine: {'line': b'-- Generating done\n'}
+[1.159584] (mbot_demo) StdoutLine: {'line': b'-- Build files have been written to: /home/ubuntu/ros2_ws/build/mbot_demo\n'}
+[1.161742] (mbot_demo) JobEnded: {'identifier': 'mbot_demo', 'rc': 'SIGINT'}
+[1.221944] (-) TimerEvent: {}
+[1.236735] (realsense_gazebo_plugin) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success\n'}
+[1.243136] (realsense_gazebo_plugin) StdoutLine: {'line': b'-- Found Threads: TRUE  \n'}
+[1.285210] (realsense_gazebo_plugin) StderrLine: {'line': b'\x1b[31mCMake Error at CMakeLists.txt:19 (find_package):\n'}
+[1.285847] (realsense_gazebo_plugin) StderrLine: {'line': b'  By not providing "Findgazebo_ros.cmake" in CMAKE_MODULE_PATH this project\n'}
+[1.286230] (realsense_gazebo_plugin) StderrLine: {'line': b'  has asked CMake to find a package configuration file provided by\n'}
+[1.286528] (realsense_gazebo_plugin) StderrLine: {'line': b'  "gazebo_ros", but CMake did not find one.\n'}
+[1.287066] (realsense_gazebo_plugin) StderrLine: {'line': b'\n'}
+[1.287431] (realsense_gazebo_plugin) StderrLine: {'line': b'  Could not find a package configuration file provided by "gazebo_ros" with\n'}
+[1.291055] (realsense_gazebo_plugin) StderrLine: {'line': b'  any of the following names:\n'}
+[1.291340] (realsense_gazebo_plugin) StderrLine: {'line': b'\n'}
+[1.291762] (realsense_gazebo_plugin) StderrLine: {'line': b'    gazebo_rosConfig.cmake\n'}
+[1.292132] (realsense_gazebo_plugin) StderrLine: {'line': b'    gazebo_ros-config.cmake\n'}
+[1.292669] (realsense_gazebo_plugin) StderrLine: {'line': b'\n'}
+[1.292994] (realsense_gazebo_plugin) StderrLine: {'line': b'  Add the installation prefix of "gazebo_ros" to CMAKE_PREFIX_PATH or set\n'}
+[1.293272] (realsense_gazebo_plugin) StderrLine: {'line': b'  "gazebo_ros_DIR" to a directory containing one of the above files.  If\n'}
+[1.293735] (realsense_gazebo_plugin) StderrLine: {'line': b'  "gazebo_ros" provides a separate development package or SDK, be sure it has\n'}
+[1.294143] (realsense_gazebo_plugin) StderrLine: {'line': b'  been installed.\n'}
+[1.297587] (realsense_gazebo_plugin) StderrLine: {'line': b'\n'}
+[1.297956] (realsense_gazebo_plugin) StderrLine: {'line': b'\x1b[0m\n'}
+[1.302031] (realsense_gazebo_plugin) StdoutLine: {'line': b'-- Configuring incomplete, errors occurred!\n'}
+[1.302399] (realsense_gazebo_plugin) StdoutLine: {'line': b'See also "/home/ubuntu/ros2_ws/build/realsense_gazebo_plugin/CMakeFiles/CMakeOutput.log".\n'}
+[1.303074] (realsense_gazebo_plugin) JobEnded: {'identifier': 'realsense_gazebo_plugin', 'rc': 'SIGINT'}
+[1.322951] (-) TimerEvent: {}
+[1.337635] (xarm_description) StdoutLine: {'line': b"-- Added test 'flake8' to check Python code syntax and style conventions\n"}
+[1.423952] (-) TimerEvent: {}
+[1.444047] (xarm_description) StdoutLine: {'line': b"-- Added test 'lint_cmake' to check CMake code style\n"}
+[1.459718] (xarm_description) StdoutLine: {'line': b"-- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257\n"}
+[1.524965] (-) TimerEvent: {}
+[1.599909] (xarm_description) StdoutLine: {'line': b"-- Added test 'xmllint' to check XML markup files\n"}
+[1.606967] (xarm_description) StdoutLine: {'line': b'-- Configuring done\n'}
+[1.626145] (-) TimerEvent: {}
+[1.627146] (xarm_description) StdoutLine: {'line': b'-- Generating done\n'}
+[1.634480] (xarm_msgs) StdoutLine: {'line': b'-- Found ament_cmake_ros: 0.10.0 (/opt/ros/humble/share/ament_cmake_ros/cmake)\n'}
+[1.638134] (xarm_description) StdoutLine: {'line': b'-- Build files have been written to: /home/ubuntu/ros2_ws/build/xarm_description\n'}
+[1.640174] (xarm_description) JobEnded: {'identifier': 'xarm_description', 'rc': 'SIGINT'}
+[1.726974] (-) TimerEvent: {}
+[1.831052] (-) TimerEvent: {}
+[1.931944] (-) TimerEvent: {}
+[2.032958] (-) TimerEvent: {}
+[2.077541] (xarm_msgs) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[2.133948] (-) TimerEvent: {}
+[2.234956] (-) TimerEvent: {}
+[2.239663] (xarm_msgs) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[2.251781] (xarm_msgs) StdoutLine: {'line': b'-- Found PythonInterp: /usr/bin/python3 (found suitable version "3.10.12", minimum required is "3.6") \n'}
+[2.252496] (xarm_msgs) StdoutLine: {'line': b'-- Found python_cmake_module: 0.10.0 (/opt/ros/humble/share/python_cmake_module/cmake)\n'}
+[2.266761] (xarm_msgs) StdoutLine: {'line': b'-- Found PythonLibs: /usr/lib/aarch64-linux-gnu/libpython3.10.so (found suitable version "3.10.12", minimum required is "3.5") \n'}
+[2.267201] (xarm_msgs) StdoutLine: {'line': b'-- Using PYTHON_EXECUTABLE: /usr/bin/python3\n'}
+[2.267405] (xarm_msgs) StdoutLine: {'line': b'-- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.10\n'}
+[2.267585] (xarm_msgs) StdoutLine: {'line': b'-- Using PYTHON_LIBRARIES: /usr/lib/aarch64-linux-gnu/libpython3.10.so\n'}
+[2.276552] (xarm_msgs) StdoutLine: {'line': b'-- Found PythonExtra: .so  \n'}
+[2.335977] (-) TimerEvent: {}
+[2.436956] (-) TimerEvent: {}
+[2.448499] (xarm_msgs) StdoutLine: {'line': b"-- Added test 'copyright' to check source files copyright and LICENSE\n"}
+[2.463218] (xarm_msgs) StdoutLine: {'line': b"-- Added test 'lint_cmake' to check CMake code style\n"}
+[2.470615] (xarm_msgs) StdoutLine: {'line': b"-- Added test 'xmllint' to check XML markup files\n"}
+[2.493262] (xarm_msgs) JobEnded: {'identifier': 'xarm_msgs', 'rc': 'SIGINT'}
+[2.504595] (xarm_api) JobSkipped: {'identifier': 'xarm_api'}
+[2.504664] (d435i_xarm_setup) JobSkipped: {'identifier': 'd435i_xarm_setup'}
+[2.504751] (xarm_controller) JobSkipped: {'identifier': 'xarm_controller'}
+[2.504832] (xarm_gazebo) JobSkipped: {'identifier': 'xarm_gazebo'}
+[2.504864] (xarm_moveit_config) JobSkipped: {'identifier': 'xarm_moveit_config'}
+[2.504911] (xarm_moveit_servo) JobSkipped: {'identifier': 'xarm_moveit_servo'}
+[2.504948] (xarm_planner) JobSkipped: {'identifier': 'xarm_planner'}
+[2.504995] (-) EventReactorShutdown: {}

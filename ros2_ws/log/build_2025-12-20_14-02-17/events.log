@@ -1,0 +1,401 @@
+[0.000000] (-) TimerEvent: {}
+[0.000136] (fanuc_astar_apf) JobQueued: {'identifier': 'fanuc_astar_apf', 'dependencies': OrderedDict()}
+[0.001302] (mbot_demo) JobQueued: {'identifier': 'mbot_demo', 'dependencies': OrderedDict()}
+[0.001383] (realsense_gazebo_plugin) JobQueued: {'identifier': 'realsense_gazebo_plugin', 'dependencies': OrderedDict()}
+[0.001458] (uf_ros_lib) JobQueued: {'identifier': 'uf_ros_lib', 'dependencies': OrderedDict()}
+[0.001516] (xarm_description) JobQueued: {'identifier': 'xarm_description', 'dependencies': OrderedDict()}
+[0.002391] (xarm_msgs) JobQueued: {'identifier': 'xarm_msgs', 'dependencies': OrderedDict()}
+[0.002448] (xarm_sdk) JobQueued: {'identifier': 'xarm_sdk', 'dependencies': OrderedDict()}
+[0.002519] (xarm_api) JobQueued: {'identifier': 'xarm_api', 'dependencies': OrderedDict([('xarm_description', '/home/ubuntu/ros2_ws/install/xarm_description'), ('xarm_msgs', '/home/ubuntu/ros2_ws/install/xarm_msgs'), ('xarm_sdk', '/home/ubuntu/ros2_ws/install/xarm_sdk')])}
+[0.003028] (d435i_xarm_setup) JobQueued: {'identifier': 'd435i_xarm_setup', 'dependencies': OrderedDict([('xarm_description', '/home/ubuntu/ros2_ws/install/xarm_description'), ('xarm_msgs', '/home/ubuntu/ros2_ws/install/xarm_msgs'), ('xarm_sdk', '/home/ubuntu/ros2_ws/install/xarm_sdk'), ('xarm_api', '/home/ubuntu/ros2_ws/install/xarm_api')])}
+[0.003181] (xarm_controller) JobQueued: {'identifier': 'xarm_controller', 'dependencies': OrderedDict([('xarm_description', '/home/ubuntu/ros2_ws/install/xarm_description'), ('xarm_msgs', '/home/ubuntu/ros2_ws/install/xarm_msgs'), ('xarm_sdk', '/home/ubuntu/ros2_ws/install/xarm_sdk'), ('xarm_api', '/home/ubuntu/ros2_ws/install/xarm_api')])}
+[0.003366] (xarm_gazebo) JobQueued: {'identifier': 'xarm_gazebo', 'dependencies': OrderedDict([('uf_ros_lib', '/home/ubuntu/ros2_ws/install/uf_ros_lib'), ('xarm_description', '/home/ubuntu/ros2_ws/install/xarm_description'), ('xarm_msgs', '/home/ubuntu/ros2_ws/install/xarm_msgs'), ('xarm_sdk', '/home/ubuntu/ros2_ws/install/xarm_sdk'), ('xarm_api', '/home/ubuntu/ros2_ws/install/xarm_api'), ('xarm_controller', '/home/ubuntu/ros2_ws/install/xarm_controller')])}
+[0.003481] (xarm_moveit_config) JobQueued: {'identifier': 'xarm_moveit_config', 'dependencies': OrderedDict([('uf_ros_lib', '/home/ubuntu/ros2_ws/install/uf_ros_lib'), ('xarm_description', '/home/ubuntu/ros2_ws/install/xarm_description'), ('xarm_msgs', '/home/ubuntu/ros2_ws/install/xarm_msgs'), ('xarm_sdk', '/home/ubuntu/ros2_ws/install/xarm_sdk'), ('xarm_api', '/home/ubuntu/ros2_ws/install/xarm_api'), ('xarm_controller', '/home/ubuntu/ros2_ws/install/xarm_controller'), ('xarm_gazebo', '/home/ubuntu/ros2_ws/install/xarm_gazebo')])}
+[0.003680] (xarm_moveit_servo) JobQueued: {'identifier': 'xarm_moveit_servo', 'dependencies': OrderedDict([('uf_ros_lib', '/home/ubuntu/ros2_ws/install/uf_ros_lib'), ('xarm_description', '/home/ubuntu/ros2_ws/install/xarm_description'), ('xarm_msgs', '/home/ubuntu/ros2_ws/install/xarm_msgs'), ('xarm_sdk', '/home/ubuntu/ros2_ws/install/xarm_sdk'), ('xarm_api', '/home/ubuntu/ros2_ws/install/xarm_api'), ('xarm_controller', '/home/ubuntu/ros2_ws/install/xarm_controller'), ('xarm_gazebo', '/home/ubuntu/ros2_ws/install/xarm_gazebo'), ('xarm_moveit_config', '/home/ubuntu/ros2_ws/install/xarm_moveit_config')])}
+[0.003771] (xarm_planner) JobQueued: {'identifier': 'xarm_planner', 'dependencies': OrderedDict([('uf_ros_lib', '/home/ubuntu/ros2_ws/install/uf_ros_lib'), ('xarm_description', '/home/ubuntu/ros2_ws/install/xarm_description'), ('xarm_msgs', '/home/ubuntu/ros2_ws/install/xarm_msgs'), ('xarm_sdk', '/home/ubuntu/ros2_ws/install/xarm_sdk'), ('xarm_api', '/home/ubuntu/ros2_ws/install/xarm_api'), ('xarm_controller', '/home/ubuntu/ros2_ws/install/xarm_controller'), ('xarm_gazebo', '/home/ubuntu/ros2_ws/install/xarm_gazebo'), ('xarm_moveit_config', '/home/ubuntu/ros2_ws/install/xarm_moveit_config')])}
+[0.003820] (xarm_description) JobStarted: {'identifier': 'xarm_description'}
+[0.004027] (xarm_msgs) JobStarted: {'identifier': 'xarm_msgs'}
+[0.005837] (xarm_sdk) JobStarted: {'identifier': 'xarm_sdk'}
+[0.007891] (uf_ros_lib) JobStarted: {'identifier': 'uf_ros_lib'}
+[0.014346] (fanuc_astar_apf) JobStarted: {'identifier': 'fanuc_astar_apf'}
+[0.019085] (mbot_demo) JobStarted: {'identifier': 'mbot_demo'}
+[0.021732] (realsense_gazebo_plugin) JobStarted: {'identifier': 'realsense_gazebo_plugin'}
+[0.025385] (xarm_description) JobProgress: {'identifier': 'xarm_description', 'progress': 'cmake'}
+[0.026499] (xarm_description) JobProgress: {'identifier': 'xarm_description', 'progress': 'build'}
+[0.027789] (xarm_description) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/ubuntu/ros2_ws/build/xarm_description', '--', '-j14', '-l14'], 'cwd': '/home/ubuntu/ros2_ws/build/xarm_description', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'ubuntu'), ('HOSTNAME', '065476be7c77'), ('SHLVL', '1'), ('LIBGL_ALWAYS_SOFTWARE', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/root'), ('OLDPWD', '/home/ubuntu/ros2_ws/src'), ('ROS_PYTHON_VERSION', '3'), ('LC_CTYPE', 'C.UTF-8'), ('ROS_DISTRO', 'humble'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('TERM', 'xterm'), ('ROS_LOCALHOST_ONLY', '0'), ('QT_X11_NO_MITSHM', '1'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin'), ('RMW_IMPLEMENTATION', 'rmw_cyclonedds_cpp'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('ROS_DOMAIN_ID', '42'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('PASSWD', 'ubuntu'), ('PWD', '/home/ubuntu/ros2_ws/build/xarm_description'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[0.031090] (xarm_msgs) JobProgress: {'identifier': 'xarm_msgs', 'progress': 'cmake'}
+[0.031240] (xarm_msgs) Command: {'cmd': ['/usr/bin/cmake', '/home/ubuntu/ros2_ws/src/xarm_ros2/xarm_msgs', '-DAMENT_CMAKE_SYMLINK_INSTALL=1', '-DCMAKE_INSTALL_PREFIX=/home/ubuntu/ros2_ws/install/xarm_msgs'], 'cwd': '/home/ubuntu/ros2_ws/build/xarm_msgs', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'ubuntu'), ('HOSTNAME', '065476be7c77'), ('SHLVL', '1'), ('LIBGL_ALWAYS_SOFTWARE', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/root'), ('OLDPWD', '/home/ubuntu/ros2_ws/src'), ('ROS_PYTHON_VERSION', '3'), ('LC_CTYPE', 'C.UTF-8'), ('ROS_DISTRO', 'humble'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('TERM', 'xterm'), ('ROS_LOCALHOST_ONLY', '0'), ('QT_X11_NO_MITSHM', '1'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin'), ('RMW_IMPLEMENTATION', 'rmw_cyclonedds_cpp'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('ROS_DOMAIN_ID', '42'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('PASSWD', 'ubuntu'), ('PWD', '/home/ubuntu/ros2_ws/build/xarm_msgs'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[0.035931] (xarm_sdk) JobProgress: {'identifier': 'xarm_sdk', 'progress': 'cmake'}
+[0.036018] (xarm_sdk) Command: {'cmd': ['/usr/bin/cmake', '/home/ubuntu/ros2_ws/src/xarm_ros2/xarm_sdk', '-DAMENT_CMAKE_SYMLINK_INSTALL=1', '-DCMAKE_INSTALL_PREFIX=/home/ubuntu/ros2_ws/install/xarm_sdk'], 'cwd': '/home/ubuntu/ros2_ws/build/xarm_sdk', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'ubuntu'), ('HOSTNAME', '065476be7c77'), ('SHLVL', '1'), ('LIBGL_ALWAYS_SOFTWARE', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/root'), ('OLDPWD', '/home/ubuntu/ros2_ws/src'), ('ROS_PYTHON_VERSION', '3'), ('LC_CTYPE', 'C.UTF-8'), ('ROS_DISTRO', 'humble'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('TERM', 'xterm'), ('ROS_LOCALHOST_ONLY', '0'), ('QT_X11_NO_MITSHM', '1'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin'), ('RMW_IMPLEMENTATION', 'rmw_cyclonedds_cpp'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('ROS_DOMAIN_ID', '42'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('PASSWD', 'ubuntu'), ('PWD', '/home/ubuntu/ros2_ws/build/xarm_sdk'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[0.099031] (-) TimerEvent: {}
+[0.202146] (-) TimerEvent: {}
+[0.304270] (-) TimerEvent: {}
+[0.304741] (mbot_demo) JobProgress: {'identifier': 'mbot_demo', 'progress': 'cmake'}
+[0.306342] (mbot_demo) JobProgress: {'identifier': 'mbot_demo', 'progress': 'build'}
+[0.311054] (mbot_demo) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/ubuntu/ros2_ws/build/mbot_demo', '--', '-j14', '-l14'], 'cwd': '/home/ubuntu/ros2_ws/build/mbot_demo', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'ubuntu'), ('HOSTNAME', '065476be7c77'), ('SHLVL', '1'), ('LIBGL_ALWAYS_SOFTWARE', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/root'), ('OLDPWD', '/home/ubuntu/ros2_ws/src'), ('ROS_PYTHON_VERSION', '3'), ('LC_CTYPE', 'C.UTF-8'), ('ROS_DISTRO', 'humble'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('TERM', 'xterm'), ('ROS_LOCALHOST_ONLY', '0'), ('QT_X11_NO_MITSHM', '1'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin'), ('RMW_IMPLEMENTATION', 'rmw_cyclonedds_cpp'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('ROS_DOMAIN_ID', '42'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('PASSWD', 'ubuntu'), ('PWD', '/home/ubuntu/ros2_ws/build/mbot_demo'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[0.320808] (xarm_msgs) StdoutLine: {'line': b'-- The C compiler identification is GNU 11.4.0\n'}
+[0.321274] (xarm_msgs) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 11.4.0\n'}
+[0.322668] (xarm_msgs) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[0.323031] (xarm_msgs) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[0.324405] (xarm_msgs) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[0.324806] (xarm_msgs) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[0.325711] (xarm_msgs) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[0.326367] (xarm_msgs) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[0.328384] (xarm_msgs) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[0.329065] (xarm_msgs) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[0.329242] (xarm_msgs) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[0.329493] (xarm_msgs) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[0.330639] (xarm_sdk) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[0.332037] (xarm_sdk) StdoutLine: {'line': b'-- Override CMake install command with custom implementation using symlinks instead of copying resources\n'}
+[0.335437] (xarm_sdk) StdoutLine: {'line': b'-- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)\n'}
+[0.335942] (xarm_sdk) StdoutLine: {'line': b'-- Configuring incomplete, errors occurred!\n'}
+[0.336424] (xarm_sdk) StdoutLine: {'line': b'See also "/home/ubuntu/ros2_ws/build/xarm_sdk/CMakeFiles/CMakeOutput.log".\n'}
+[0.336794] (xarm_sdk) StderrLine: {'line': b'\x1b[31mCMake Error at CMakeLists.txt:57 (message):\n'}
+[0.338854] (xarm_sdk) StderrLine: {'line': b'  xarm_sdk contains sub-modules, Please use the following command to get or\n'}
+[0.339625] (xarm_sdk) StderrLine: {'line': b'  update the sub-module code first\n'}
+[0.340219] (xarm_sdk) StderrLine: {'line': b'\n'}
+[0.340853] (xarm_sdk) StderrLine: {'line': b'    $ git pull\n'}
+[0.341337] (xarm_sdk) StderrLine: {'line': b'    $ git submodule sync\n'}
+[0.343617] (xarm_sdk) StderrLine: {'line': b'    $ git submodule update --init --remote\n'}
+[0.344889] (xarm_sdk) StderrLine: {'line': b'\n'}
+[0.345509] (xarm_sdk) StderrLine: {'line': b'\x1b[0m\n'}
+[0.346325] (xarm_msgs) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[0.347312] (realsense_gazebo_plugin) JobProgress: {'identifier': 'realsense_gazebo_plugin', 'progress': 'cmake'}
+[0.347494] (realsense_gazebo_plugin) Command: {'cmd': ['/usr/bin/cmake', '/home/ubuntu/ros2_ws/src/xarm_ros2/thirdparty/realsense_gazebo_plugin', '-DAMENT_CMAKE_SYMLINK_INSTALL=1', '-DCMAKE_INSTALL_PREFIX=/home/ubuntu/ros2_ws/install/realsense_gazebo_plugin'], 'cwd': '/home/ubuntu/ros2_ws/build/realsense_gazebo_plugin', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'ubuntu'), ('HOSTNAME', '065476be7c77'), ('SHLVL', '1'), ('LIBGL_ALWAYS_SOFTWARE', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/root'), ('OLDPWD', '/home/ubuntu/ros2_ws/src'), ('ROS_PYTHON_VERSION', '3'), ('LC_CTYPE', 'C.UTF-8'), ('ROS_DISTRO', 'humble'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('TERM', 'xterm'), ('ROS_LOCALHOST_ONLY', '0'), ('QT_X11_NO_MITSHM', '1'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin'), ('RMW_IMPLEMENTATION', 'rmw_cyclonedds_cpp'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('ROS_DOMAIN_ID', '42'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('PASSWD', 'ubuntu'), ('PWD', '/home/ubuntu/ros2_ws/build/realsense_gazebo_plugin'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[0.353252] (xarm_sdk) CommandEnded: {'returncode': 1}
+[0.354334] (xarm_description) CommandEnded: {'returncode': 0}
+[0.355292] (xarm_description) JobProgress: {'identifier': 'xarm_description', 'progress': 'install'}
+[0.355449] (xarm_description) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/ubuntu/ros2_ws/build/xarm_description'], 'cwd': '/home/ubuntu/ros2_ws/build/xarm_description', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'ubuntu'), ('HOSTNAME', '065476be7c77'), ('SHLVL', '1'), ('LIBGL_ALWAYS_SOFTWARE', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/root'), ('OLDPWD', '/home/ubuntu/ros2_ws/src'), ('ROS_PYTHON_VERSION', '3'), ('LC_CTYPE', 'C.UTF-8'), ('ROS_DISTRO', 'humble'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('TERM', 'xterm'), ('ROS_LOCALHOST_ONLY', '0'), ('QT_X11_NO_MITSHM', '1'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin'), ('RMW_IMPLEMENTATION', 'rmw_cyclonedds_cpp'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('ROS_DOMAIN_ID', '42'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('PASSWD', 'ubuntu'), ('PWD', '/home/ubuntu/ros2_ws/build/xarm_description'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[0.356534] (realsense_gazebo_plugin) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[0.357092] (xarm_description) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[0.357604] (xarm_description) StdoutLine: {'line': b'-- Execute custom install script\n'}
+[0.358160] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description//rviz/display.rviz\n'}
+[0.358685] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description//urdf/_private_macro.xacro\n'}
+[0.366691] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description//urdf/camera/camera.gazebo.xacro\n'}
+[0.370190] (xarm_sdk) JobEnded: {'identifier': 'xarm_sdk', 'rc': 1}
+[0.371721] (mbot_demo) JobEnded: {'identifier': 'mbot_demo', 'rc': 'SIGINT'}
+[0.373562] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description//urdf/camera/realsense.gazebo.xacro\n'}
+[0.376712] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description//urdf/camera/realsense_d435i.urdf.xacro\n'}
+[0.381099] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description//urdf/common/common.gazebo.xacro\n'}
+[0.385599] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description//urdf/common/common.link.xacro\n'}
+[0.396377] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description//urdf/common/common.material.xacro\n'}
+[0.400509] (realsense_gazebo_plugin) StdoutLine: {'line': b'-- Override CMake install command with custom implementation using symlinks instead of copying resources\n'}
+[0.403023] (xarm_msgs) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter \n'}
+[0.403601] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description//urdf/dual_xarm_device.urdf.xacro\n'}
+[0.405049] (-) TimerEvent: {}
+[0.408580] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description//urdf/gripper/bio_gripper.gazebo.xacro\n'}
+[0.412228] (realsense_gazebo_plugin) StdoutLine: {'line': b'-- Found rclcpp: 16.0.16 (/opt/ros/humble/share/rclcpp/cmake)\n'}
+[0.416228] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description//urdf/gripper/bio_gripper.ros2_control.xacro\n'}
+[0.421655] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description//urdf/gripper/bio_gripper.transmission.xacro\n'}
+[0.428096] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description//urdf/gripper/bio_gripper.urdf.xacro\n'}
+[0.430999] (realsense_gazebo_plugin) StdoutLine: {'line': b'-- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)\n'}
+[0.433471] (realsense_gazebo_plugin) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[0.434107] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description//urdf/gripper/bio_gripper_macro.xacro\n'}
+[0.436429] (realsense_gazebo_plugin) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)\n'}
+[0.438924] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description//urdf/gripper/gripper.urdf.xacro\n'}
+[0.440955] (xarm_msgs) StdoutLine: {'line': b'-- Override CMake install command with custom implementation using symlinks instead of copying resources\n'}
+[0.441460] (realsense_gazebo_plugin) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[0.443817] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description//urdf/gripper/gripper_macro.xacro\n'}
+[0.449390] (realsense_gazebo_plugin) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[0.450778] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description//urdf/gripper/lite_gripper.urdf.xacro\n'}
+[0.461469] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description//urdf/gripper/xarm_gripper.gazebo.xacro\n'}
+[0.465361] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description//urdf/gripper/xarm_gripper.ros2_control.xacro\n'}
+[0.465808] (realsense_gazebo_plugin) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)\n'}
+[0.466575] (realsense_gazebo_plugin) StdoutLine: {'line': b'-- Found rmw_cyclonedds_cpp: 1.3.4 (/opt/ros/humble/share/rmw_cyclonedds_cpp/cmake)\n'}
+[0.470023] (xarm_msgs) StdoutLine: {'line': b'-- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)\n'}
+[0.472429] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description//urdf/gripper/xarm_gripper.transmission.xacro\n'}
+[0.475693] (realsense_gazebo_plugin) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_cyclonedds_cpp' as default\n"}
+[0.479349] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description//urdf/gripper/xarm_gripper.urdf.xacro\n'}
+[0.484014] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description//urdf/gripper/xarm_gripper_macro.xacro\n'}
+[0.489370] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description//urdf/lite6/lite6.gazebo.xacro\n'}
+[0.495300] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description//urdf/lite6/lite6.ros2_control.xacro\n'}
+[0.505542] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description//urdf/lite6/lite6.transmission.xacro\n'}
+[0.506749] (-) TimerEvent: {}
+[0.511321] (realsense_gazebo_plugin) StderrLine: {'line': b'\x1b[31mCMake Error at CMakeLists.txt:19 (find_package):\n'}
+[0.511714] (realsense_gazebo_plugin) StderrLine: {'line': b'  By not providing "Findgazebo_ros.cmake" in CMAKE_MODULE_PATH this project\n'}
+[0.512447] (realsense_gazebo_plugin) StderrLine: {'line': b'  has asked CMake to find a package configuration file provided by\n'}
+[0.515386] (realsense_gazebo_plugin) StderrLine: {'line': b'  "gazebo_ros", but CMake did not find one.\n'}
+[0.515547] (realsense_gazebo_plugin) StderrLine: {'line': b'\n'}
+[0.515702] (realsense_gazebo_plugin) StderrLine: {'line': b'  Could not find a package configuration file provided by "gazebo_ros" with\n'}
+[0.516166] (realsense_gazebo_plugin) StderrLine: {'line': b'  any of the following names:\n'}
+[0.516833] (realsense_gazebo_plugin) StderrLine: {'line': b'\n'}
+[0.517221] (realsense_gazebo_plugin) StderrLine: {'line': b'    gazebo_rosConfig.cmake\n'}
+[0.524798] (realsense_gazebo_plugin) StderrLine: {'line': b'    gazebo_ros-config.cmake\n'}
+[0.525098] (realsense_gazebo_plugin) StderrLine: {'line': b'\n'}
+[0.525401] (realsense_gazebo_plugin) StderrLine: {'line': b'  Add the installation prefix of "gazebo_ros" to CMAKE_PREFIX_PATH or set\n'}
+[0.525634] (realsense_gazebo_plugin) StderrLine: {'line': b'  "gazebo_ros_DIR" to a directory containing one of the above files.  If\n'}
+[0.526705] (realsense_gazebo_plugin) StderrLine: {'line': b'  "gazebo_ros" provides a separate development package or SDK, be sure it has\n'}
+[0.526864] (realsense_gazebo_plugin) StderrLine: {'line': b'  been installed.\n'}
+[0.527018] (realsense_gazebo_plugin) StderrLine: {'line': b'\n'}
+[0.527210] (realsense_gazebo_plugin) StderrLine: {'line': b'\x1b[0m\n'}
+[0.527354] (realsense_gazebo_plugin) StdoutLine: {'line': b'-- Configuring incomplete, errors occurred!\n'}
+[0.527505] (realsense_gazebo_plugin) StdoutLine: {'line': b'See also "/home/ubuntu/ros2_ws/build/realsense_gazebo_plugin/CMakeFiles/CMakeOutput.log".\n'}
+[0.527648] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description//urdf/lite6/lite6.urdf.xacro\n'}
+[0.527804] (realsense_gazebo_plugin) JobEnded: {'identifier': 'realsense_gazebo_plugin', 'rc': 'SIGINT'}
+[0.529392] (xarm_msgs) StdoutLine: {'line': b'-- Found std_msgs: 4.9.0 (/opt/ros/humble/share/std_msgs/cmake)\n'}
+[0.529802] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description//urdf/lite6/lite6_robot_macro.xacro\n'}
+[0.530187] (uf_ros_lib) JobEnded: {'identifier': 'uf_ros_lib', 'rc': 'SIGINT'}
+[0.531289] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description//urdf/other/other_geometry.urdf.xacro\n'}
+[0.533051] (fanuc_astar_apf) JobEnded: {'identifier': 'fanuc_astar_apf', 'rc': 'SIGINT'}
+[0.535818] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description//urdf/uf850/uf850.gazebo.xacro\n'}
+[0.540044] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description//urdf/uf850/uf850.ros2_control.xacro\n'}
+[0.544368] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description//urdf/uf850/uf850.transmission.xacro\n'}
+[0.545546] (xarm_msgs) StdoutLine: {'line': b'-- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)\n'}
+[0.547777] (xarm_msgs) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[0.548899] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description//urdf/uf850/uf850.urdf.xacro\n'}
+[0.552156] (xarm_msgs) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)\n'}
+[0.553605] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description//urdf/uf850/uf850_robot_macro.xacro\n'}
+[0.558793] (xarm_msgs) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[0.559554] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description//urdf/vacuum_gripper/lite_vacuum_gripper.urdf.xacro\n'}
+[0.564176] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description//urdf/vacuum_gripper/vacuum_gripper.urdf.xacro\n'}
+[0.567274] (xarm_msgs) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[0.568527] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description//urdf/vacuum_gripper/vacuum_gripper_macro.xacro\n'}
+[0.572860] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description//urdf/vacuum_gripper/xarm_vacuum_gripper.urdf.xacro\n'}
+[0.577207] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description//urdf/xarm5/xarm5.gazebo.xacro\n'}
+[0.580600] (xarm_msgs) StdoutLine: {'line': b'-- Found geometry_msgs: 4.9.0 (/opt/ros/humble/share/geometry_msgs/cmake)\n'}
+[0.581246] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description//urdf/xarm5/xarm5.ros2_control.xacro\n'}
+[0.587565] (xarm_msgs) StdoutLine: {'line': b'-- Found rosidl_default_generators: 1.2.0 (/opt/ros/humble/share/rosidl_default_generators/cmake)\n'}
+[0.589665] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description//urdf/xarm5/xarm5.transmission.xacro\n'}
+[0.594225] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description//urdf/xarm5/xarm5.urdf.xacro\n'}
+[0.598487] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description//urdf/xarm5/xarm5_robot_macro.xacro\n'}
+[0.603398] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description//urdf/xarm6/xarm6.gazebo.xacro\n'}
+[0.607009] (-) TimerEvent: {}
+[0.607726] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description//urdf/xarm6/xarm6.ros2_control.xacro\n'}
+[0.611962] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description//urdf/xarm6/xarm6.transmission.xacro\n'}
+[0.616751] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description//urdf/xarm6/xarm6.urdf.xacro\n'}
+[0.624958] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description//urdf/xarm6/xarm6_robot_macro.xacro\n'}
+[0.631028] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description//urdf/xarm7/xarm7.gazebo.xacro\n'}
+[0.635928] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description//urdf/xarm7/xarm7.ros2_control.xacro\n'}
+[0.642953] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description//urdf/xarm7/xarm7.transmission.xacro\n'}
+[0.648231] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description//urdf/xarm7/xarm7.urdf.xacro\n'}
+[0.655552] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description//urdf/xarm7/xarm7_robot_macro.xacro\n'}
+[0.661699] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description//urdf/xarm7_mirror/xarm7_mirror.gazebo.xacro\n'}
+[0.666619] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description//urdf/xarm7_mirror/xarm7_mirror.ros2_control.xacro\n'}
+[0.671897] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description//urdf/xarm7_mirror/xarm7_mirror.transmission.xacro\n'}
+[0.676635] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description//urdf/xarm7_mirror/xarm7_mirror.urdf.xacro\n'}
+[0.681728] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description//urdf/xarm7_mirror/xarm7_mirror_robot_macro.xacro\n'}
+[0.689393] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description//urdf/xarm_device.urdf.xacro\n'}
+[0.701984] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description//urdf/xarm_device_macro.xacro\n'}
+[0.709048] (-) TimerEvent: {}
+[0.735829] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description//config/kinematics/default/lite6_default_kinematics.yaml\n'}
+[0.741203] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description//config/kinematics/default/uf850_default_kinematics.yaml\n'}
+[0.752625] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description//config/kinematics/default/xarm5_default_kinematics.yaml\n'}
+[0.757509] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description//config/kinematics/default/xarm6_default_kinematics.yaml\n'}
+[0.761981] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description//config/kinematics/default/xarm7_default_kinematics.yaml\n'}
+[0.767334] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description//config/kinematics/default/xarm7_mirror_default_kinematics.yaml\n'}
+[0.772397] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description//config/kinematics/gen_kinematics_params.py\n'}
+[0.782646] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description//config/link_inertial/gen_link_inertial_params.py\n'}
+[0.787587] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description//config/link_inertial/xarm5_type5_HT_BR.yaml\n'}
+[0.792279] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description//config/link_inertial/xarm5_type5_HT_BR2.yaml\n'}
+[0.800288] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description//config/link_inertial/xarm5_type5_HT_LD.yaml\n'}
+[0.808398] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description//config/link_inertial/xarm5_type5_UJ_BR_2403.yaml\n'}
+[0.809161] (-) TimerEvent: {}
+[0.819214] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description//config/link_inertial/xarm6_type11_HT_LD.yaml\n'}
+[0.831155] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description//config/link_inertial/xarm6_type12_HT_LDBR2.yaml\n'}
+[0.837913] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description//config/link_inertial/xarm6_type6_HT2_LD.yaml\n'}
+[0.847754] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description//config/link_inertial/xarm6_type6_HT_BR.yaml\n'}
+[0.852498] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description//config/link_inertial/xarm6_type6_HT_BR2.yaml\n'}
+[0.857225] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description//config/link_inertial/xarm6_type6_HT_LD.yaml\n'}
+[0.861688] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description//config/link_inertial/xarm6_type6_UJ_BR_2403.yaml\n'}
+[0.866302] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description//config/link_inertial/xarm6_type8_HT2_BR2.yaml\n'}
+[0.877075] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description//config/link_inertial/xarm6_type9_HT_BR2.yaml\n'}
+[0.882187] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description//config/link_inertial/xarm7_type13_HT_BR2.yaml\n'}
+[0.890196] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description//config/link_inertial/xarm7_type3_YT_SP.yaml\n'}
+[0.898139] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description//config/link_inertial/xarm7_type7_HT_BR.yaml\n'}
+[0.905937] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description//config/link_inertial/xarm7_type7_HT_BR2.yaml\n'}
+[0.909704] (-) TimerEvent: {}
+[0.914519] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description//config/link_inertial/xarm7_type7_HT_LD.yaml\n'}
+[0.919480] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description//config/link_inertial/xarm7_type7_UJ_BR_2403.yaml\n'}
+[0.958696] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description//meshes/camera/realsense/collision/d435_with_cam_stand.stl\n'}
+[0.963855] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description//meshes/camera/realsense/visual/d435_with_cam_stand.stl\n'}
+[0.968718] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description//meshes/end_tool/collision/end_tool.stl\n'}
+[0.974210] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description//meshes/end_tool/collision/end_tool_1300.stl\n'}
+[0.979496] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description//meshes/end_tool/visual/end_tool_1300.stl\n'}
+[0.984239] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description//meshes/gripper/bio/left_finger.stl\n'}
+[0.991382] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description//meshes/gripper/bio/link_base.stl\n'}
+[0.995481] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description//meshes/gripper/bio/right_finger.stl\n'}
+[1.006219] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description//meshes/gripper/lite/collision/gripper_lite.stl\n'}
+[1.010008] (-) TimerEvent: {}
+[1.011610] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description//meshes/gripper/lite/visual/gripper_lite.stl\n'}
+[1.016212] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description//meshes/gripper/xarm/base_link.stl\n'}
+[1.020501] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description//meshes/gripper/xarm/left_finger.stl\n'}
+[1.024729] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description//meshes/gripper/xarm/left_inner_knuckle.stl\n'}
+[1.028894] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description//meshes/gripper/xarm/left_outer_knuckle.stl\n'}
+[1.033066] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description//meshes/gripper/xarm/right_finger.stl\n'}
+[1.038500] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description//meshes/gripper/xarm/right_inner_knuckle.stl\n'}
+[1.042875] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description//meshes/gripper/xarm/right_outer_knuckle.stl\n'}
+[1.047752] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description//meshes/lite6/collision/link1.stl\n'}
+[1.051874] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description//meshes/lite6/collision/link2.stl\n'}
+[1.056124] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description//meshes/lite6/collision/link3.stl\n'}
+[1.060402] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description//meshes/lite6/collision/link4.stl\n'}
+[1.064929] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description//meshes/lite6/collision/link5.stl\n'}
+[1.070074] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description//meshes/lite6/collision/link6.stl\n'}
+[1.075220] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description//meshes/lite6/collision/link_base.stl\n'}
+[1.079985] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description//meshes/lite6/visual/link1.stl\n'}
+[1.084492] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description//meshes/lite6/visual/link2.stl\n'}
+[1.089010] (xarm_msgs) StdoutLine: {'line': b'-- Found ament_cmake_ros: 0.10.0 (/opt/ros/humble/share/ament_cmake_ros/cmake)\n'}
+[1.093400] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description//meshes/lite6/visual/link3.stl\n'}
+[1.097595] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description//meshes/lite6/visual/link4.stl\n'}
+[1.105653] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description//meshes/lite6/visual/link5.stl\n'}
+[1.109870] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description//meshes/lite6/visual/link6.stl\n'}
+[1.110113] (-) TimerEvent: {}
+[1.113939] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description//meshes/lite6/visual/link_base.stl\n'}
+[1.124731] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description//meshes/uf850/collision/link1.stl\n'}
+[1.142807] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description//meshes/uf850/collision/link2.stl\n'}
+[1.148121] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description//meshes/uf850/collision/link3.stl\n'}
+[1.152865] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description//meshes/uf850/collision/link4.stl\n'}
+[1.157513] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description//meshes/uf850/collision/link5.stl\n'}
+[1.164361] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description//meshes/uf850/collision/link6.stl\n'}
+[1.169627] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description//meshes/uf850/collision/link_base.stl\n'}
+[1.175232] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description//meshes/uf850/visual/link1.stl\n'}
+[1.180326] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description//meshes/uf850/visual/link2.stl\n'}
+[1.185230] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description//meshes/uf850/visual/link3.stl\n'}
+[1.192045] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description//meshes/uf850/visual/link4.stl\n'}
+[1.201323] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description//meshes/uf850/visual/link5.stl\n'}
+[1.207889] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description//meshes/uf850/visual/link6.stl\n'}
+[1.211265] (-) TimerEvent: {}
+[1.213028] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description//meshes/uf850/visual/link_base.stl\n'}
+[1.221235] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description//meshes/vacuum_gripper/lite/collision/vacuum_gripper_lite.stl\n'}
+[1.234346] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description//meshes/vacuum_gripper/lite/visual/vacuum_gripper_lite.stl\n'}
+[1.240650] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description//meshes/vacuum_gripper/xarm/collision/vacuum_gripper.stl\n'}
+[1.246914] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description//meshes/vacuum_gripper/xarm/visual/vacuum_gripper.stl\n'}
+[1.253010] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description//meshes/xarm5/visual/link1.stl\n'}
+[1.257926] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description//meshes/xarm5/visual/link2.stl\n'}
+[1.263874] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description//meshes/xarm5/visual/link3.stl\n'}
+[1.268309] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description//meshes/xarm5/visual/link4.stl\n'}
+[1.272194] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description//meshes/xarm5/visual/link5.stl\n'}
+[1.276360] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description//meshes/xarm5/visual/link_base.stl\n'}
+[1.281469] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description//meshes/xarm5_1305/collision/link1.obj\n'}
+[1.285476] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description//meshes/xarm5_1305/collision/link2.obj\n'}
+[1.289924] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description//meshes/xarm5_1305/collision/link3.obj\n'}
+[1.298079] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description//meshes/xarm5_1305/collision/link4.obj\n'}
+[1.302385] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description//meshes/xarm5_1305/collision/link5.obj\n'}
+[1.306431] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description//meshes/xarm5_1305/collision/link_base.obj\n'}
+[1.311031] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description//meshes/xarm5_1305/visual/link1.stl\n'}
+[1.311419] (-) TimerEvent: {}
+[1.315504] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description//meshes/xarm5_1305/visual/link2.stl\n'}
+[1.320677] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description//meshes/xarm5_1305/visual/link3.stl\n'}
+[1.327946] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description//meshes/xarm5_1305/visual/link4.stl\n'}
+[1.337307] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description//meshes/xarm5_1305/visual/link5.stl\n'}
+[1.341599] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description//meshes/xarm5_1305/visual/link_base.stl\n'}
+[1.346140] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description//meshes/xarm6/visual/link1.stl\n'}
+[1.350272] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description//meshes/xarm6/visual/link2.stl\n'}
+[1.354578] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description//meshes/xarm6/visual/link3.stl\n'}
+[1.359583] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description//meshes/xarm6/visual/link4.stl\n'}
+[1.363814] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description//meshes/xarm6/visual/link5.stl\n'}
+[1.367832] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description//meshes/xarm6/visual/link6.stl\n'}
+[1.371856] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description//meshes/xarm6/visual/link_base.stl\n'}
+[1.376556] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description//meshes/xarm6_1305/collision/link1.obj\n'}
+[1.380537] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description//meshes/xarm6_1305/collision/link2.obj\n'}
+[1.384718] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description//meshes/xarm6_1305/collision/link3.obj\n'}
+[1.390051] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description//meshes/xarm6_1305/collision/link4.obj\n'}
+[1.394385] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description//meshes/xarm6_1305/collision/link5.obj\n'}
+[1.398094] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description//meshes/xarm6_1305/collision/link6.obj\n'}
+[1.402286] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description//meshes/xarm6_1305/collision/link_base.obj\n'}
+[1.406697] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description//meshes/xarm6_1305/visual/link1.stl\n'}
+[1.410397] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description//meshes/xarm6_1305/visual/link2.stl\n'}
+[1.412011] (-) TimerEvent: {}
+[1.414753] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description//meshes/xarm6_1305/visual/link3.stl\n'}
+[1.421541] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description//meshes/xarm6_1305/visual/link4.stl\n'}
+[1.432375] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description//meshes/xarm6_1305/visual/link5.stl\n'}
+[1.436556] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description//meshes/xarm6_1305/visual/link6.stl\n'}
+[1.440757] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description//meshes/xarm6_1305/visual/link_base.stl\n'}
+[1.445600] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description//meshes/xarm7/visual/link1.stl\n'}
+[1.449564] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description//meshes/xarm7/visual/link2.stl\n'}
+[1.454785] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description//meshes/xarm7/visual/link3.stl\n'}
+[1.458937] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description//meshes/xarm7/visual/link4.stl\n'}
+[1.463002] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description//meshes/xarm7/visual/link5.stl\n'}
+[1.467031] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description//meshes/xarm7/visual/link6.stl\n'}
+[1.470982] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description//meshes/xarm7/visual/link7.stl\n'}
+[1.474977] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description//meshes/xarm7/visual/link_base.stl\n'}
+[1.479855] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description//meshes/xarm7_1305/collision/link1.obj\n'}
+[1.485947] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description//meshes/xarm7_1305/collision/link2.obj\n'}
+[1.490333] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description//meshes/xarm7_1305/collision/link3.obj\n'}
+[1.494228] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description//meshes/xarm7_1305/collision/link4.obj\n'}
+[1.498138] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description//meshes/xarm7_1305/collision/link5.obj\n'}
+[1.502262] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description//meshes/xarm7_1305/collision/link6.obj\n'}
+[1.506439] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description//meshes/xarm7_1305/collision/link7.obj\n'}
+[1.510843] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description//meshes/xarm7_1305/collision/link_base.obj\n'}
+[1.513244] (-) TimerEvent: {}
+[1.518679] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description//meshes/xarm7_1305/visual/link1.stl\n'}
+[1.530418] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description//meshes/xarm7_1305/visual/link2.stl\n'}
+[1.534894] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description//meshes/xarm7_1305/visual/link3.stl\n'}
+[1.538993] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description//meshes/xarm7_1305/visual/link4.stl\n'}
+[1.542938] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description//meshes/xarm7_1305/visual/link5.stl\n'}
+[1.549621] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description//meshes/xarm7_1305/visual/link6.stl\n'}
+[1.554174] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description//meshes/xarm7_1305/visual/link7.stl\n'}
+[1.558293] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description//meshes/xarm7_1305/visual/link_base.stl\n'}
+[1.562879] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description//meshes/xarm7_mirror/collision/link1.stl\n'}
+[1.566679] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description//meshes/xarm7_mirror/collision/link2.stl\n'}
+[1.570566] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description//meshes/xarm7_mirror/collision/link3.stl\n'}
+[1.574510] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description//meshes/xarm7_mirror/collision/link4.stl\n'}
+[1.584344] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description//meshes/xarm7_mirror/collision/link5.stl\n'}
+[1.588617] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description//meshes/xarm7_mirror/collision/link6.stl\n'}
+[1.595631] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description//meshes/xarm7_mirror/collision/link7.stl\n'}
+[1.599420] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description//meshes/xarm7_mirror/collision/link_base.stl\n'}
+[1.604068] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description//meshes/xarm7_mirror/visual/link1.stl\n'}
+[1.607907] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description//meshes/xarm7_mirror/visual/link2.stl\n'}
+[1.608333] (xarm_msgs) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[1.614207] (-) TimerEvent: {}
+[1.615988] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description//meshes/xarm7_mirror/visual/link3.stl\n'}
+[1.620447] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description//meshes/xarm7_mirror/visual/link4.stl\n'}
+[1.624245] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description//meshes/xarm7_mirror/visual/link5.stl\n'}
+[1.628303] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description//meshes/xarm7_mirror/visual/link6.stl\n'}
+[1.632698] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description//meshes/xarm7_mirror/visual/link7.stl\n'}
+[1.636983] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description//meshes/xarm7_mirror/visual/link_base.stl\n'}
+[1.644865] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description//launch/_robot_description.launch.py\n'}
+[1.649476] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description//launch/_robot_joint_state.launch.py\n'}
+[1.653374] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description//launch/_robot_rviz_display.launch.py\n'}
+[1.657255] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description//launch/_rviz_display.launch.py\n'}
+[1.661600] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description//launch/lib/robot_description_lib.py\n'}
+[1.665455] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description//launch/lite6_rviz_display.launch.py\n'}
+[1.669489] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description//launch/uf850_rviz_display.launch.py\n'}
+[1.673604] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description//launch/xarm5_rviz_display.launch.py\n'}
+[1.678935] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description//launch/xarm6_rviz_display.launch.py\n'}
+[1.684496] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description//launch/xarm7_mirror_rviz_display.launch.py\n'}
+[1.688432] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description//launch/xarm7_rviz_display.launch.py\n'}
+[1.694391] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/ament_index/resource_index/package_run_dependencies/xarm_description\n'}
+[1.705214] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/ament_index/resource_index/parent_prefix_path/xarm_description\n'}
+[1.710698] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description/environment/ament_prefix_path.sh\n'}
+[1.715001] (-) TimerEvent: {}
+[1.715879] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description/environment/ament_prefix_path.dsv\n'}
+[1.719952] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description/environment/path.sh\n'}
+[1.724042] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description/environment/path.dsv\n'}
+[1.728126] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description/local_setup.bash\n'}
+[1.731980] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description/local_setup.sh\n'}
+[1.735959] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description/local_setup.zsh\n'}
+[1.740814] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description/local_setup.dsv\n'}
+[1.745509] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description/package.dsv\n'}
+[1.750152] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/ament_index/resource_index/packages/xarm_description\n'}
+[1.754272] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description/cmake/xarm_descriptionConfig.cmake\n'}
+[1.759076] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description/cmake/xarm_descriptionConfig-version.cmake\n'}
+[1.763068] (xarm_description) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/ros2_ws/install/xarm_description/share/xarm_description/package.xml\n'}
+[1.767737] (xarm_description) JobEnded: {'identifier': 'xarm_description', 'rc': 'SIGINT'}
+[1.782953] (xarm_msgs) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[1.793730] (xarm_msgs) StdoutLine: {'line': b'-- Found PythonInterp: /usr/bin/python3 (found suitable version "3.10.12", minimum required is "3.6") \n'}
+[1.794663] (xarm_msgs) StdoutLine: {'line': b'-- Found python_cmake_module: 0.10.0 (/opt/ros/humble/share/python_cmake_module/cmake)\n'}
+[1.806567] (xarm_msgs) StdoutLine: {'line': b'-- Found PythonLibs: /usr/lib/aarch64-linux-gnu/libpython3.10.so (found suitable version "3.10.12", minimum required is "3.5") \n'}
+[1.806884] (xarm_msgs) StdoutLine: {'line': b'-- Using PYTHON_EXECUTABLE: /usr/bin/python3\n'}
+[1.807104] (xarm_msgs) StdoutLine: {'line': b'-- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.10\n'}
+[1.807328] (xarm_msgs) StdoutLine: {'line': b'-- Using PYTHON_LIBRARIES: /usr/lib/aarch64-linux-gnu/libpython3.10.so\n'}
+[1.816040] (-) TimerEvent: {}
+[1.816792] (xarm_msgs) StdoutLine: {'line': b'-- Found PythonExtra: .so  \n'}
+[1.917032] (-) TimerEvent: {}
+[1.990426] (xarm_msgs) StdoutLine: {'line': b"-- Added test 'copyright' to check source files copyright and LICENSE\n"}
+[2.005093] (xarm_msgs) StdoutLine: {'line': b"-- Added test 'lint_cmake' to check CMake code style\n"}
+[2.012757] (xarm_msgs) StdoutLine: {'line': b"-- Added test 'xmllint' to check XML markup files\n"}
+[2.018012] (-) TimerEvent: {}
+[2.038437] (xarm_msgs) StdoutLine: {'line': b'-- Configuring done\n'}
+[2.119040] (-) TimerEvent: {}
+[2.220325] (-) TimerEvent: {}
+[2.246039] (xarm_msgs) StdoutLine: {'line': b'-- Generating done\n'}
+[2.286031] (xarm_msgs) StdoutLine: {'line': b'-- Build files have been written to: /home/ubuntu/ros2_ws/build/xarm_msgs\n'}
+[2.291011] (xarm_msgs) JobEnded: {'identifier': 'xarm_msgs', 'rc': 'SIGINT'}
+[2.303115] (xarm_api) JobSkipped: {'identifier': 'xarm_api'}
+[2.303264] (d435i_xarm_setup) JobSkipped: {'identifier': 'd435i_xarm_setup'}
+[2.303367] (xarm_controller) JobSkipped: {'identifier': 'xarm_controller'}
+[2.303437] (xarm_gazebo) JobSkipped: {'identifier': 'xarm_gazebo'}
+[2.303475] (xarm_moveit_config) JobSkipped: {'identifier': 'xarm_moveit_config'}
+[2.303507] (xarm_moveit_servo) JobSkipped: {'identifier': 'xarm_moveit_servo'}
+[2.303544] (xarm_planner) JobSkipped: {'identifier': 'xarm_planner'}
+[2.303579] (-) EventReactorShutdown: {}

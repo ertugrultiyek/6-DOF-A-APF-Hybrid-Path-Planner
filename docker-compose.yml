@@ -1,0 +1,51 @@
+services:
+  ros_desktop:
+    build:
+      context: ./docker/ros2-desktop
+      dockerfile: Dockerfile
+    container_name: ros2_desktop
+    shm_size: "2gb"
+    security_opt:
+      - seccomp=unconfined
+    environment:
+      - ROS_DOMAIN_ID=42
+      - RMW_IMPLEMENTATION=rmw_cyclonedds_cpp
+      - ROS_LOCALHOST_ONLY=0
+      - LIBGL_ALWAYS_SOFTWARE=1
+      - QT_X11_NO_MITSHM=1
+      # optional: many tiryoh images honor these; harmless if ignored
+      - USER=ubuntu
+      - PASSWORD=ubuntu
+    volumes:
+      - ./ros2_ws:/home/ubuntu/ros2_ws
+    ports:
+      - "6080:80"    # noVNC
+      - "5900:5900"  # VNC optional
+    networks:
+      - rosnet
+
+  ros_dev:
+    build:
+      context: ./docker/ros2-desktop
+      dockerfile: Dockerfile
+    container_name: ros2_dev
+    shm_size: "2gb"
+    security_opt:
+      - seccomp=unconfined
+    environment:
+      - ROS_DOMAIN_ID=42
+      - RMW_IMPLEMENTATION=rmw_cyclonedds_cpp
+      - ROS_LOCALHOST_ONLY=0
+      - LIBGL_ALWAYS_SOFTWARE=1
+      - QT_X11_NO_MITSHM=1
+    volumes:
+      - ./ros2_ws:/home/ubuntu/ros2_ws
+    # IMPORTANT: bypass the VNC/supervisor entrypoint, just give me a shell container
+    entrypoint: ["/bin/bash", "-lc"]
+    command: ["sleep infinity"]
+    networks:
+      - rosnet
+
+networks:
+  rosnet:
+    driver: bridge

@@ -1,0 +1,29 @@
+[0.035s] Invoking command in '/home/ubuntu/ros2_ws/build/xarm_sdk': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/ubuntu/ros2_ws/src/xarm_ros2/xarm_sdk -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/ubuntu/ros2_ws/install/xarm_sdk
+[0.325s] -- The C compiler identification is GNU 11.4.0
+[0.326s] -- The CXX compiler identification is GNU 11.4.0
+[0.331s] -- Detecting C compiler ABI info
+[0.346s] -- Detecting C compiler ABI info - done
+[0.351s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.352s] -- Detecting C compile features
+[0.352s] -- Detecting C compile features - done
+[0.360s] -- Detecting CXX compiler ABI info
+[0.465s] -- Detecting CXX compiler ABI info - done
+[0.471s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.472s] -- Detecting CXX compile features
+[0.472s] -- Detecting CXX compile features - done
+[0.480s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.584s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.651s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.694s] -- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[0.762s] [31mCMake Error at CMakeLists.txt:57 (message):
+[0.763s]   xarm_sdk contains sub-modules, Please use the following command to get or
+[0.764s]   update the sub-module code first
+[0.765s] 
+[0.766s]     $ git pull
+[0.768s]     $ git submodule sync
+[0.768s]     $ git submodule update --init --remote
+[0.768s] 
+[0.768s] [0m
+[0.770s] -- Configuring incomplete, errors occurred!
+[0.771s] See also "/home/ubuntu/ros2_ws/build/xarm_sdk/CMakeFiles/CMakeOutput.log".
+[0.773s] Invoked command in '/home/ubuntu/ros2_ws/build/xarm_sdk' returned '1': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/ubuntu/ros2_ws/src/xarm_ros2/xarm_sdk -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/ubuntu/ros2_ws/install/xarm_sdk

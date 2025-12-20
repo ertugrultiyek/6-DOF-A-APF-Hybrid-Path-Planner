@@ -1,0 +1,17 @@
+[0.268s] Invoking command in '/home/ubuntu/ros2_ws/build/fanuc_astar_apf': PYTHONPATH=/home/ubuntu/ros2_ws/build/fanuc_astar_apf/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ubuntu/ros2_ws/install/fanuc_astar_apf/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/ubuntu/ros2_ws/build/fanuc_astar_apf/build --no-deps symlink_data
+[0.375s] running develop
+[0.441s] running egg_info
+[0.441s] writing fanuc_astar_apf.egg-info/PKG-INFO
+[0.441s] writing dependency_links to fanuc_astar_apf.egg-info/dependency_links.txt
+[0.442s] writing entry points to fanuc_astar_apf.egg-info/entry_points.txt
+[0.442s] writing requirements to fanuc_astar_apf.egg-info/requires.txt
+[0.443s] writing top-level names to fanuc_astar_apf.egg-info/top_level.txt
+[0.445s] reading manifest file 'fanuc_astar_apf.egg-info/SOURCES.txt'
+[0.447s] writing manifest file 'fanuc_astar_apf.egg-info/SOURCES.txt'
+[0.447s] running build_ext
+[0.447s] Creating /home/ubuntu/ros2_ws/install/fanuc_astar_apf/lib/python3.10/site-packages/fanuc-astar-apf.egg-link (link to .)
+[0.449s] Installing scene_setup script to /home/ubuntu/ros2_ws/install/fanuc_astar_apf/lib/fanuc_astar_apf
+[0.451s] 
+[0.452s] Installed /home/ubuntu/ros2_ws/build/fanuc_astar_apf
+[0.452s] running symlink_data
+[0.465s] Invoked command in '/home/ubuntu/ros2_ws/build/fanuc_astar_apf' returned '0': PYTHONPATH=/home/ubuntu/ros2_ws/build/fanuc_astar_apf/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ubuntu/ros2_ws/install/fanuc_astar_apf/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/ubuntu/ros2_ws/build/fanuc_astar_apf/build --no-deps symlink_data
