@@ -1,0 +1,20 @@
+running develop
+running egg_info
+writing fanuc_astar_apf.egg-info/PKG-INFO
+writing dependency_links to fanuc_astar_apf.egg-info/dependency_links.txt
+writing entry points to fanuc_astar_apf.egg-info/entry_points.txt
+writing requirements to fanuc_astar_apf.egg-info/requires.txt
+writing top-level names to fanuc_astar_apf.egg-info/top_level.txt
+reading manifest file 'fanuc_astar_apf.egg-info/SOURCES.txt'
+writing manifest file 'fanuc_astar_apf.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/ubuntu/ros2_ws/install/fanuc_astar_apf/lib/python3.10/site-packages/fanuc-astar-apf.egg-link (link to .)
+Installing apf_planner script to /home/ubuntu/ros2_ws/install/fanuc_astar_apf/lib/fanuc_astar_apf
+Installing astar_planner script to /home/ubuntu/ros2_ws/install/fanuc_astar_apf/lib/fanuc_astar_apf
+Installing baseline_runner script to /home/ubuntu/ros2_ws/install/fanuc_astar_apf/lib/fanuc_astar_apf
+Installing hybrid_planner script to /home/ubuntu/ros2_ws/install/fanuc_astar_apf/lib/fanuc_astar_apf
+Installing scene_setup script to /home/ubuntu/ros2_ws/install/fanuc_astar_apf/lib/fanuc_astar_apf
+Installing validity_oracle script to /home/ubuntu/ros2_ws/install/fanuc_astar_apf/lib/fanuc_astar_apf
+
+Installed /home/ubuntu/ros2_ws/build/fanuc_astar_apf
+running symlink_data

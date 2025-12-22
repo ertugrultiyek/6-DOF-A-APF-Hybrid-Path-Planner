@@ -1,3 +1,4 @@
+from importlib_metadata import entry_points
 from setuptools import find_packages, setup
 
 package_name = 'fanuc_astar_apf'
@@ -23,10 +24,13 @@ setup(
         ],
     },
     entry_points={
-        'console_scripts': [
-            'scene_setup = fanuc_astar_apf.scene_setup:main',
-            'validity_oracle = fanuc_astar_apf.validity_oracle:main',
-            'baseline_runner = fanuc_astar_apf.baseline_runner:main',
+        "console_scripts": [
+            "scene_setup = fanuc_astar_apf.scene_setup:main",
+            "validity_oracle = fanuc_astar_apf.validity_oracle:main",
+            "baseline_runner = fanuc_astar_apf.baseline_runner:main",
+            "astar_planner = fanuc_astar_apf.astar_planner:main",
+            "apf_planner = fanuc_astar_apf.apf_planner:main",
+            "hybrid_planner = fanuc_astar_apf.hybrid_planner:main",
         ],
     },
 )

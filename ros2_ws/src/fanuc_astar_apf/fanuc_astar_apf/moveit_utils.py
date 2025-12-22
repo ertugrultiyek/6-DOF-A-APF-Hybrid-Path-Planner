@@ -32,6 +32,10 @@ class MoveItHelpers(Node):
     """
 
     def __init__(self, node_name: str):
+        self.hold_js_pub = None
+        self._hold_timer = None
+        self._hold_msg = None
+
         super().__init__(node_name)
         self._latest_js: Optional[JointState] = None
         self.create_subscription(JointState, "/joint_states", self._on_js, 10)
@@ -74,6 +78,30 @@ class MoveItHelpers(Node):
         if not fut.done() or fut.result() is None:
             return False
         return bool(fut.result().valid)
+    
+    def hold_final_state(self, q_final, rate_hz: float = 10.0):
+        # Lazily create publisher only when needed
+        if self.hold_js_pub is None:
+            self.hold_js_pub = self.create_publisher(JointState, "/joint_states", 10)
+
+        msg = JointState()
+        msg.name = list(JOINT_NAMES)
+        msg.position = [float(x) for x in q_final]
+        msg.header.frame_id = "base_link"
+        self._hold_msg = msg
+
+        if self._hold_timer is not None:
+            self._hold_timer.cancel()
+
+        period = 1.0 / max(1.0, rate_hz)
+        self._hold_timer = self.create_timer(period, self._publish_hold_js)
+        self.get_logger().info("Holding final joint state on /joint_states (Ctrl+C to release).")
+
+    def _publish_hold_js(self):
+        if self._hold_msg is None or self.hold_js_pub is None:
+            return
+        self._hold_msg.header.stamp = self.get_clock().now().to_msg()
+        self.hold_js_pub.publish(self._hold_msg)
 
     def publish_path(self, q_path: List[List[float]], label: str = "custom_path"):
         """
@@ -100,3 +128,5 @@ class MoveItHelpers(Node):
 
         self.display_pub.publish(msg)
         self.get_logger().info(f"Published {label}: {len(q_path)} waypoints to {DISPLAY_TOPIC}")
+        self.hold_final_state(q_path[-1], rate_hz=10.0)
+
